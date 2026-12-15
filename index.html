@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>和洽共融　理解小測試</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="school">慈幼英文學校　中六級　周會堂</p>
+    <h1>和洽共融　理解小測試</h1>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- 開始 -->
+  <section id="screen-start" class="card">
+    <h2>開始之前</h2>
+    <p>這是「和洽共融」周會堂的小測試，共 <span id="total-start">10</span> 題，每題四選一。</p>
+    <ul class="plain">
+      <li>選好答案後，會即時顯示對錯和簡短解釋。</li>
+      <li>完成後會顯示分數，可以重新再做一次。</li>
+      <li>毋須登入，也不會收集姓名或任何個人資料。</li>
+    </ul>
+    <button type="button" class="btn primary" id="btn-start">開始測試</button>
+  </section>
+
+  <!-- 題目 -->
+  <section id="screen-quiz" class="card" hidden>
+    <div class="progress-row">
+      <span id="progress-text">第 1 題，共 10 題</span>
+      <span id="score-live" aria-live="polite"></span>
+    </div>
+    <div class="progress" aria-hidden="true"><div class="progress-bar" id="progress-bar"></div></div>
+
+    <h2 class="question" id="question-text" tabindex="-1"></h2>
+
+    <div class="options" id="options" role="group" aria-labelledby="question-text"></div>
+
+    <div class="feedback" id="feedback" hidden aria-live="polite">
+      <p class="feedback-title" id="feedback-title"></p>
+      <p class="feedback-answer" id="feedback-answer"></p>
+      <p class="feedback-explain" id="feedback-explain"></p>
+    </div>
+
+    <button type="button" class="btn primary" id="btn-next" hidden>下一題</button>
+  </section>
+
+  <!-- 結果 -->
+  <section id="screen-result" class="card" hidden>
+    <h2 tabindex="-1" id="result-title">測試完成</h2>
+    <p class="score-big" id="score-big"></p>
+    <p class="score-msg" id="score-msg"></p>
+
+    <h3>回顧</h3>
+    <ol class="review" id="review"></ol>
+
+    <button type="button" class="btn primary" id="btn-retry">再做一次</button>
+
+    <div class="resources">
+      <h3>需要時，可以找這些支援</h3>
+      <ul class="plain">
+        <li>「情緒通」18111：24 小時精神健康支援熱線</li>
+        <li>賽馬會心導遊+：<a href="https://www.jcthplus.org/" target="_blank" rel="noopener noreferrer">https://www.jcthplus.org/</a></li>
+        <li>新生會 330：<a href="https://newlife330.hk/" target="_blank" rel="noopener noreferrer">https://newlife330.hk/</a></li>
+      </ul>
+      <p class="small">如需即時情緒支援，可致電「情緒通」18111。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">本小測試不會收集或儲存任何個人資料。</div>
+</footer>
+
+<noscript><p class="wrap">這個小測試需要開啟 JavaScript 才能使用。</p></noscript>
+<script src="quiz.js"></script>
+</body>
+</html>
